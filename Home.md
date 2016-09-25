@@ -6,4 +6,5 @@ Welcome to the real-time-graph wiki!
 * [d3js](https://d3js.org/)
  * [https://github.com/d3/d3/wiki/Gallery](https://github.com/d3/d3/wiki/Gallery)
 
-
+* [Google Chart](https://developers.google.com/chart/)
+* [highcharts](http://www.highcharts.com/)
