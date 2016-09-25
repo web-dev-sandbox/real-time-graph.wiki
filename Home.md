@@ -8,3 +8,6 @@ Welcome to the real-time-graph wiki!
 
 * [Google Chart](https://developers.google.com/chart/)
 * [highcharts](http://www.highcharts.com/)
+
+
+* [Fusioncharts](http://www.fusioncharts.com/charts/realtime-charts/)
